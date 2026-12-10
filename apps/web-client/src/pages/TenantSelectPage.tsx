@@ -6,7 +6,7 @@ import { demoMenuPath } from '../utils/table-query';
 import { isValidSlugFormat, normalizeSlug } from '../utils/tenant-resolve';
 
 const DEMO_TENANT_SLUG =
-  (import.meta.env.VITE_DEMO_TENANT_SLUG as string | undefined)?.trim().toLowerCase() || 'brasato';
+  (import.meta.env.VITE_DEMO_TENANT_SLUG as string | undefined)?.trim().toLowerCase() || 'bistro-demo';
 
 export function TenantSelectPage() {
   const { t } = useTranslation();
