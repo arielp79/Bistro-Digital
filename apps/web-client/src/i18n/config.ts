@@ -27,6 +27,10 @@ const resources = {
         notFound: 'No encontramos ese restaurante. Verificá el código e intentá de nuevo.',
         scanQrHint: 'Si tenés el QR de la mesa, escanealo directamente — no necesitás ingresar el código.',
         changeRestaurant: 'Cambiar restaurante',
+        or: 'o',
+        tryDemo: 'Probar demo',
+        tryDemoHint: 'Mirá el menú de un restaurante de ejemplo, sin registrarte.',
+        demoUnavailable: 'La demo no está disponible en este momento. Probá más tarde.',
       },
     },
     menu: {
@@ -152,6 +156,10 @@ const resources = {
         notFound: 'Restaurant not found. Check the code and try again.',
         scanQrHint: 'If you have the table QR, scan it directly — no code needed.',
         changeRestaurant: 'Change restaurant',
+        or: 'or',
+        tryDemo: 'Try the demo',
+        tryDemoHint: 'Browse a sample restaurant menu, no sign-up required.',
+        demoUnavailable: 'The demo is not available right now. Please try again later.',
       },
     },
     menu: {
@@ -277,6 +285,10 @@ const resources = {
         notFound: 'Restaurante não encontrado. Verifique o código e tente novamente.',
         scanQrHint: 'Se você tem o QR da mesa, escaneie diretamente — não precisa digitar o código.',
         changeRestaurant: 'Trocar restaurante',
+        or: 'ou',
+        tryDemo: 'Testar demo',
+        tryDemoHint: 'Veja o cardápio de um restaurante de exemplo, sem cadastro.',
+        demoUnavailable: 'A demo não está disponível agora. Tente mais tarde.',
       },
     },
     menu: {
